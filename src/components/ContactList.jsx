@@ -9,6 +9,7 @@ const ContactList = () => {
   const fetchContacts = async () => {
     try {
       const response = await axios.get(`${API_URL}/api/contacts`);
+      // console.log(response.data)
       setContacts(response.data);
     } catch (error) {
       console.error('Error fetching contacts:', error);
